@@ -1,0 +1,7 @@
+take key
+north
+open chest
+south
+east
+north
+use coin
